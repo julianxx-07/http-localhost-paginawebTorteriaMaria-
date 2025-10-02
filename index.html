@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>La Tortería de María</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container-menu">
+            <img src="public/Logo.jpeg" alt="La Tortería de María Logo">
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#promociones">Promociones</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="container-social-media">
+            <nav class="nav-social-media">
+                <ul class="social-media">
+                    <li><a href="https://www.instagram.com/latorteriademaria" target="_blank"><img src="public/SkillIconsInstagram.svg" alt="Instagram"></a></li>
+                    <li><a href="https://www.facebook.com/share/1BtcyW2wzA/" target="_blank"><img src="public/LogosFacebook.svg" alt="Facebook"></a></li>
+                    <li><a href="https://www.tiktok.com/@latorteriademaria?_t=ZS-9057tDmKdA0&_r=1" target="_blank"><img src="public/LogosTiktokIcon.svg" alt="Tiktok"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container-hero">
+            <h1>Pastelería Creativa y Artesanal</h1>
+            <p class="sub_texto">Detalles dulces que marcan momentos inolvidables</p>
+            <a href="#productos" class="btn-productos">Ver Productos</a>
+        </div>
+    </section>
+
+    <section id="productos" class="productos">
+        <h2>NUESTROS PRODUCTOS</h2>
+        <div class="container-productos">
+            <div class="producto">
+                <img src="public/tortas1.jpg" alt="Tortas">
+                <h2>Tortas personalizadas</h2>
+                <p>Tortas personalizadas, deliciosas y diseñadas a tu gusto, ideales para celebrar momentos únicos.</p>
+            </div>
+            <div class="producto">
+                <img src="public/galletas1.jpg" alt="Galletas">
+                <h2>Galletas</h2>
+                <p>Galletas artesanales, crujientes y llenas de sabor, elaboradas con ingredientes frescos para disfrutar en cualquier momento.</p>
+            </div>
+            <div class="producto">
+                <img src="public/cuchareables1.jpg" alt="Cuchareables">
+                <h2>Cuchareables</h2>
+                <p>Postres cuchareables, cremosos y llenos de sabor, perfectos para disfrutar bocado a bocado.</p>
+            </div>
+            <div class="producto">
+                <img src="public/rolloscanela1.jpg" alt="Rollos de canela">
+                <h2>Rollos de Canela</h2>
+                <p>Rollos de canela suaves y esponjosos, con un aroma irresistible y glaseado dulce que enamora. </p>
+            </div>
+            <div class="producto">
+                <img src="public/brownie1.jpg" alt="Brownies">
+                <h2>Brownies</h2>
+                <p>Brownies artesanales, suaves y húmedos, con un intenso sabor a chocolate que conquista cada bocado.</p>
+            </div>
+            <div class="producto">
+                <img src="public/cupcakes1.jpg" alt="Cupcakes personalizados">
+                <h2>Cupcakes</h2>
+                <p>Cupcakes esponjosos y decorados con crema suave, perfectos para endulzar cualquier ocasión.</p>
+            </div>  
+        </div>
+    </section>
+
+    <section id="nosotros" class="nosotros">
+        <div class="container-nosotros">
+            <h2>Sobre Nosotros</h2>
+            <p>Somos una pastelería artesanal colombiana ubicada en Cajicá, Cundinamarca. Creamos postres con diseño y sabor para celebrar la vida con dulzura y estilo. Trabajamos con ingredientes de alta calidad y un toque de amor en cada preparación.</p>
+        </div>
+    </section>
+
+    <section id="testimonios" class="testimonios">
+        <h2>Testimonios</h2>
+        <div class="container-testimonios">
+            <div class="testimonio">
+                <blockquote>“Encargué una torta temática y superó mis expectativas. ¡100% recomendados!”</blockquote>
+                <cite>- Cliente feliz</cite>
+            </div>
+            <div class="testimonio">
+                <blockquote>“Atención personalizada y tortas exquisitas. ¡Volveré pronto!”</blockquote>
+                <cite>- Daniela G.</cite>
+            </div>
+        </div>
+    </section>
+
+    <section id="promociones" class="promociones">
+        <h2>Promociones</h2>
+        <p>Descubre nuestras promociones exclusivas del mes. Consulta disponibilidad y haz tu pedido con anticipación.</p>
+        <a href="https://wa.me/573144473174"><img src="public/LogosWhatsappIcon.svg" alt="Whatsapp"></a>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <div class="response-message" style="display: none;">
+            <p></p>
+        </div>
+        <form class="container-contacto">
+            <h2>Contáctanos</h2>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="Ingresa tu correo electrónico" required>
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje" required></textarea>
+            <button type="submit" class="enviar">Enviar</button>
+        </form>
+    </section>
+
+    <section class="mapa">
+        <h2>Nuestra Ubicación</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3975.121549739549!2d-74.0274807241864!3d4.919324039721806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e407763ed5df7f9%3A0xbd37f1fcde30c0d7!2sC%2F%204A%20%23%204-35%2C%20Cajic%C3%A1%2C%20Cundinamarca!5e0!3m2!1ses-419!2sco!4v1758403105617!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 La Torterá de María</p>
+        <p>Whatsapp: +57 3144473174</p>
+        <p>Dirección: Calle 4A # 4-35, Cajicá, Cundinamarca, Colombia</p>
+    </footer>
+
+    <article class="chatbot-article">
+        <div class="chatbot-bubble">
+            💬
+        </div>
+    </article>
+
+    <article class="chatbot-container" style="display: none;">
+        <div class="chatbot-header">🍰 Asistente La Tortería de María</div>
+        <div class="chatbot-messages"></div>
+        <div style="display:flex;">
+            <input type="text" class="chatbot-input" placeholder="Escribe tu pregunta..." />
+            <button class="chatbot-send">Enviar</button>
+        </div>
+    </article>
+
+    <script src="main.js"></script>
+</body>
+</html>
